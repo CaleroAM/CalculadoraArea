@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <!-- Colores principales de la aplicación -->
+    <color name="fondo_principal">#F5F5F5</color>
+    <color name="texto_principal">#333333</color>
+    <color name="texto_secundario">#666666</color>
+    <color name="titulo_seccion">#2196F3</color>
+    <color name="resultado">#1B5E20</color>
+
+    <!-- Colores para botones -->
+    <color name="boton_principal">#2196F3</color>
+    <color name="boton_principal_presionado">#1976D2</color>
+    <color name="boton_secundario">#FF9800</color>
+    <color name="boton_secundario_presionado">#F57C00</color>
+    <color name="boton_salir">#F44336</color>
+    <color name="boton_salir_presionado">#D32F2F</color>
+
+    <!-- Colores para campos de texto -->
+    <color name="edittext_fondo">#FFFFFF</color>
+    <color name="edittext_borde">#CCCCCC</color>
+    <color name="resultado_fondo">#E8F5E8</color>
+    <color name="resultado_borde">#4CAF50</color>
+</resources>
